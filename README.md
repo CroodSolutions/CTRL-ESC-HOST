@@ -103,3 +103,7 @@ The direct work on this started with **Kitsune-Sec** and **FlawdC0de**, and late
 *   [Escaping from GUI Applications - HackTricks](https://book.hacktricks.wiki/en/hardware-physical-access/escaping-from-gui-applications.html)
 *   [Give me a browser, I'll give you a shell](https://medium.com/@Rend_/give-me-a-browser-ill-give-you-a-shell-de19811defa0)
 *   [How to prevent hacking out of kiosk](https://payatu.com/blog/how-to-prevent-hacking-out-of-kiosk/)
+
+### Automated Tooling
+
+*   [Flipper Zero BadUSB script automating all possible key combinations](https://github.com/KhaelK138/badusb-kiosk-breakout)
